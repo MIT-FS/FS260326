@@ -5,7 +5,7 @@ package org.example;
 
 public class App {
     public String getGreeting() {
-        return "Hola mundo me llamo <uvus>";
+        return "Hola mundo me llamo juagutseg";
     }
 
     public static void main(String[] args) {
