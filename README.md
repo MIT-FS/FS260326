@@ -1,3 +1,3 @@
 # Repositorio para el primer control práctico de FS-MUIT
 
-## Este es el repositorio de diesanbar2
+## Este es el repositorio de <uvus>
